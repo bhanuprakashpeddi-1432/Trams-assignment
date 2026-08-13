@@ -1,0 +1,6 @@
+jwt:
+  secret: test-secret-key-that-is-at-least-256-bits-long-for-hmac-sha256-algorithm
+  expiration: 3600000
+
+nats:
+  enabled: false
